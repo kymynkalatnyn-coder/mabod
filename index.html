@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>منيو المطعم</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1 class="hi">🍔 منيو المطعم</h1>
+
+  <!-- قائمة الطعام -->
+  <div class="menu">
+    <div class="item">
+      <h1>برجر</h1>
+      <p>السعر: 5000 دينار</p>
+      <button onclick="addToCart('برجر', 5000)">اضف للسلة</button>
+    </div>
+    <div class="item">
+      <h1>بيتزا</h1>
+      <p>السعر: 8000 دينار</p>
+      <button onclick="addToCart('بيتزا', 8000)">اضف للسلة</button>
+    </div>
+    <div class="item">
+      <h1>لفة سورية</h1>
+      <p>السعر: 1000 دينار</p>
+      <button onclick="addToCart('لفة سورية', 1000)">اضف للسلة</button>
+    </div>
+    <div class="item">
+      <h1>بطاطا مقلية</h1>
+      <p>السعر: 3000 دينار</p>
+      <button onclick="addToCart('بطاطا مقلية', 3000)">اضف للسلة</button>
+    </div>
+  </div>
+
+  <!-- 🛒 قسم السلة -->
+  <div id="cart">
+    <h2>🛒 السلة</h2>
+    <ul id="cart-items"></ul>
+    <p id="total">المجموع: 0 دينار</p>
+    <button onclick="checkout()">إرسال الطلب</button>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
